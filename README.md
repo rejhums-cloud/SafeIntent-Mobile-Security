@@ -1,4 +1,4 @@
-# SafeIntent: Static and Dynamic Analysis of Android Intent Hijacking
+# SafeIntent: Demonstrating and Preventing Android Intent Hijacking
 
 ## Overview
 
