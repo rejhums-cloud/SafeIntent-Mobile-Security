@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/infoMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:paddingTop="60dp"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Security Report"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/infoText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="17sp"
+            android:textColor="#000000"
+            android:lineSpacingExtra="7dp"
+            android:text="Vulnerability Name:\nAndroid Intent Hijacking\n\nCategory:\nInsecure Inter-App Communication / IPC Misuse\n\nAffected Flow:\nImplicit Intent Sender\n\nAffected Data:\nIntent extra key = secret\nIntent extra value = SESSION_TOKEN_12345\n\nRoot Cause:\nThe victim app sends sensitive data without specifying an explicit receiver. Android's intent resolution system can deliver the implicit intent to any app with a matching intent-filter.\n\nImpact:\nA malicious external app can register the same action and receive the sensitive data.\n\nMitigation:\n1. Use explicit intents for sensitive data.\n2. Keep private components non-exported using android:exported=false.\n3. Avoid sending tokens or user identifiers through implicit intents.\n4. Use permission-protected components when external communication is required." />
+
+    </LinearLayout>
+</ScrollView>
